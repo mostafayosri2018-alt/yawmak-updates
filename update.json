@@ -1,0 +1,18 @@
+{
+  "version": "2.25.72",
+  "versionCode": 34,
+  "apkUrl": "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.72.apk.b64.part1",
+  "apkParts": [
+    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.72.apk.b64.part1",
+    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.72.apk.b64.part2",
+    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.72.apk.b64.part3",
+    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.72.apk.b64.part4",
+    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.72.apk.b64.part5",
+    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.72.apk.b64.part6",
+    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.72.apk.b64.part7",
+    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.72.apk.b64.part8"
+  ],
+  "encoding": "base64",
+  "sha256": "ecf6546fa0ed1607fd2c42235bc4c6f8a72b5422b2de6c716091075e5e70d2df",
+  "notes": "التحديث من جوه التطبيق بقى من GitHub، مع كل تصليحات 2.25.71."
+}
