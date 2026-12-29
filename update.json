@@ -1,18 +1,18 @@
 {
-  "version": "2.25.75",
-  "versionCode": 37,
-  "apkUrl": "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.75.apk.b64.part1",
+  "version": "2.25.76",
+  "versionCode": 38,
+  "apkUrl": "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.76.apk.b64.part1",
   "apkParts": [
-    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.75.apk.b64.part1",
-    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.75.apk.b64.part2",
-    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.75.apk.b64.part3",
-    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.75.apk.b64.part4",
-    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.75.apk.b64.part5",
-    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.75.apk.b64.part6",
-    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.75.apk.b64.part7",
-    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.75.apk.b64.part8"
+    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.76.apk.b64.part1",
+    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.76.apk.b64.part2",
+    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.76.apk.b64.part3",
+    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.76.apk.b64.part4",
+    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.76.apk.b64.part5",
+    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.76.apk.b64.part6",
+    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.76.apk.b64.part7",
+    "https://raw.githubusercontent.com/mostafayosri2018-alt/yawmak-updates/main/yawmak-2.25.76.apk.b64.part8"
   ],
   "encoding": "base64",
-  "sha256": "d695993bf4c5aa035c6812aa2c883ca8329c5fc4e1a12f14f5bac44ce64071f1",
-  "notes": "صفحة المصحف كريمي ذهبي: إطار كلاسيك وخط أسود قوي"
+  "sha256": "ab757f79aef313318dacfbaa76e1f4ef49d308dbab4ab8277a0c5a8569c86a6e",
+  "notes": "المصحف طبق الفيديو + أحكام التجويد في الآية + مفتاح التبديل الزجاجي"
 }
